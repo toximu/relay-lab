@@ -33,8 +33,8 @@
       "passed": false
     }
   ],
-  "checked_at_utc": "2026-12-18T09:26:51.732728+00:00",
-  "archive_sha256": "b7d6cc3c5c603820817e23005c36a5fef4ab5d1ed980c7a08de2ba7451208f0a",
+  "checked_at_utc": "2026-12-18T09:55:12.089552+00:00",
+  "archive_sha256": "c088b95af067e39d998d52032c00a1a497ac04cfb11fbdcd7f6a095c7231502c",
   "archive_has_no_env_or_pyc": true,
   "docker_available": false,
   "integration_status": "saved Docker reports verified; docker_available refers to current process only",

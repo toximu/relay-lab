@@ -4,6 +4,8 @@ __pycache__/
 *.pyc
 dist/
 RelayLab-submission.zip
+RelayLab-reports.zip
+release-check/
 reports/*.json
 reports/*.log
 !reports/local-validation.json
@@ -17,5 +19,11 @@ reports/*.log
 !reports/warmup-*.json
 !reports/images.json
 !reports/docker-cleanup.json
+!reports/ci-success.json
+!reports/release.json
+!reports/download-validation.json
+!reports/downloaded-churn.json
+!reports/downloaded-images.json
+!reports/downloaded-coturn.log
 !reports/unit.log
 !reports/coturn.log

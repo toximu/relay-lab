@@ -1,0 +1,96 @@
+coturn-1  | 0: (1): INFO: System cpu num is 16
+coturn-1  | 0: (1): INFO: System cpu num is 16
+coturn-1  | 0: (1): INFO: System enable num is 16
+coturn-1  | 0: (1): INFO: Listener address to use: 172.30.0.2
+coturn-1  | 0: (1): INFO: Relay address to use: 172.30.0.2
+coturn-1  | 0: (1): INFO: Black listing: 0.0.0.0-255.255.255.255
+coturn-1  | 0: (1): INFO: White listing: 172.30.0.2
+coturn-1  | 0: (1): INFO: Coturn Version Coturn-4.6.3 'Gorst'
+coturn-1  | 0: (1): INFO: Max number of open files/sockets allowed for this process: 524288
+coturn-1  | 0: (1): INFO: Due to the open files/sockets limitation, max supported number of TURN Sessions possible is: 262000 (approximately)
+coturn-1  | 0: (1): INFO: 
+coturn-1  | 
+coturn-1  | ==== Show him the instruments, Practical Frost: ====
+coturn-1  | 
+coturn-1  | 0: (1): INFO: OpenSSL compile-time version: OpenSSL 3.0.15 3 Sep 2024 (0x300000f0)
+coturn-1  | 0: (1): INFO: TLS 1.3 supported
+coturn-1  | 0: (1): INFO: DTLS 1.2 supported
+coturn-1  | 0: (1): INFO: TURN/STUN ALPN supported
+coturn-1  | 0: (1): INFO: Third-party authorization (oAuth) supported
+coturn-1  | 0: (1): INFO: GCM (AEAD) supported
+coturn-1  | 0: (1): INFO: SQLite supported, default database location is /var/lib/coturn/turndb
+coturn-1  | 0: (1): INFO: Redis supported
+coturn-1  | 0: (1): INFO: PostgreSQL supported
+coturn-1  | 0: (1): INFO: MySQL supported
+coturn-1  | 0: (1): INFO: MongoDB supported
+coturn-1  | 0: (1): INFO: Default Net Engine version: 3 (UDP thread per CPU core)
+coturn-1  | 0: (1): INFO: Domain name: 
+coturn-1  | 0: (1): INFO: Default realm: relaylab.local
+coturn-1  | 0: (1): INFO: CONFIG: --no-tcp-relay: TCP relay endpoints are not allowed.
+coturn-1  | 0: (1): INFO: Certificate file found: //turn_server_cert.pem
+coturn-1  | 0: (1): INFO: Private key file found: //turn_server_pkey.pem
+coturn-1  | 0: (1): WARNING: Cannot create pid file: /var/run/turnserver.pid
+coturn-1  | 0: (1): INFO: pid file created: /var/tmp/turnserver.pid
+coturn-1  | 0: (1): INFO: IO method: epoll (with changelist)
+coturn-1  | 0: (1): WARNING: STUN CHANGE_REQUEST not supported: only one IP address is provided
+coturn-1  | 0: (1): INFO: Wait for relay ports initialization...
+coturn-1  | 0: (1): INFO:   relay 172.30.0.2 initialization...
+coturn-1  | 0: (1): INFO:   relay 172.30.0.2 initialization done
+coturn-1  | 0: (1): INFO: Relay ports initialization done
+coturn-1  | 0: (7): DEBUG: turn server id=0 created
+coturn-1  | 0: (8): DEBUG: turn server id=1 created
+coturn-1  | 0: (9): DEBUG: turn server id=2 created
+coturn-1  | 0: (10): DEBUG: turn server id=3 created
+coturn-1  | 0: (11): DEBUG: turn server id=4 created
+coturn-1  | 0: (12): DEBUG: turn server id=5 created
+coturn-1  | 0: (13): DEBUG: turn server id=6 created
+coturn-1  | 0: (14): DEBUG: turn server id=7 created
+coturn-1  | 0: (16): DEBUG: turn server id=9 created
+coturn-1  | 0: (15): DEBUG: turn server id=8 created
+coturn-1  | 0: (17): DEBUG: turn server id=10 created
+coturn-1  | 0: (18): DEBUG: turn server id=11 created
+coturn-1  | 0: (19): DEBUG: turn server id=12 created
+coturn-1  | 0: (1): INFO: Total General servers: 16
+coturn-1  | 0: (20): DEBUG: turn server id=13 created
+coturn-1  | 0: (21): DEBUG: turn server id=14 created
+coturn-1  | 0: (22): DEBUG: turn server id=15 created
+coturn-1  | 0: (1): INFO: Total auth threads: 9
+coturn-1  | 0: (1): INFO: prometheus collector disabled, not started
+coturn-1  | 3: (12): DEBUG: Global turn allocation count incremented, now 1
+coturn-1  | 3: (10): DEBUG: Global turn allocation count incremented, now 2
+coturn-1  | 7: (14): DEBUG: Global turn allocation count incremented, now 3
+coturn-1  | 7: (12): DEBUG: Global turn allocation count decremented, now 2
+coturn-1  | 8: (10): DEBUG: Global turn allocation count decremented, now 1
+coturn-1  | 8: (13): DEBUG: Global turn allocation count incremented, now 2
+coturn-1  | 12: (7): DEBUG: Global turn allocation count incremented, now 3
+coturn-1  | 12: (14): DEBUG: Global turn allocation count decremented, now 2
+coturn-1  | 12: (13): DEBUG: Global turn allocation count decremented, now 1
+coturn-1  | 12: (8): DEBUG: Global turn allocation count incremented, now 2
+coturn-1  | 16: (11): DEBUG: Global turn allocation count incremented, now 3
+coturn-1  | 16: (7): DEBUG: Global turn allocation count decremented, now 2
+coturn-1  | 16: (8): DEBUG: Global turn allocation count decremented, now 1
+coturn-1  | 17: (21): DEBUG: Global turn allocation count incremented, now 2
+coturn-1  | 20: (15): DEBUG: Global turn allocation count incremented, now 3
+coturn-1  | 21: (11): DEBUG: Global turn allocation count decremented, now 2
+coturn-1  | 21: (21): DEBUG: Global turn allocation count decremented, now 1
+coturn-1  | 21: (20): DEBUG: Global turn allocation count incremented, now 2
+coturn-1  | 25: (14): DEBUG: Global turn allocation count incremented, now 3
+coturn-1  | 25: (15): DEBUG: Global turn allocation count decremented, now 2
+coturn-1  | 25: (20): DEBUG: Global turn allocation count decremented, now 1
+coturn-1  | 25: (21): DEBUG: Global turn allocation count incremented, now 2
+coturn-1  | 29: (17): DEBUG: Global turn allocation count incremented, now 3
+coturn-1  | 29: (14): DEBUG: Global turn allocation count decremented, now 2
+coturn-1  | 30: (21): DEBUG: Global turn allocation count decremented, now 1
+coturn-1  | 30: (15): DEBUG: Global turn allocation count incremented, now 2
+coturn-1  | 34: (7): DEBUG: Global turn allocation count incremented, now 3
+coturn-1  | 34: (17): DEBUG: Global turn allocation count decremented, now 2
+coturn-1  | 34: (15): DEBUG: Global turn allocation count decremented, now 1
+coturn-1  | 34: (22): DEBUG: Global turn allocation count incremented, now 2
+coturn-1  | 38: (15): DEBUG: Global turn allocation count incremented, now 3
+coturn-1  | 38: (7): DEBUG: Global turn allocation count decremented, now 2
+coturn-1  | 38: (22): DEBUG: Global turn allocation count decremented, now 1
+coturn-1  | 39: (16): DEBUG: Global turn allocation count incremented, now 2
+coturn-1  | 42: (15): DEBUG: Global turn allocation count incremented, now 3
+coturn-1  | 43: (15): DEBUG: Global turn allocation count decremented, now 2
+coturn-1  | 43: (16): DEBUG: Global turn allocation count decremented, now 1
+coturn-1  | 43: (8): DEBUG: Global turn allocation count incremented, now 2

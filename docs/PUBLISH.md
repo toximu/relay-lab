@@ -10,7 +10,7 @@ git add .github .gitignore .dockerignore Dockerfile docker-compose.yml LICENSE T
 git status --short
 git commit -m "Add RelayLab CLI, tests, Docker lab and report"
 git branch -M main
-git remote add origin https://github.com/toximu/relay-lab.git
+git remote add origin git@github.com:toximu/relay-lab.git
 git push -u origin main
 ```
 
@@ -25,6 +25,14 @@ git remote -v
 
 Если `origin` уже указывает на этот репозиторий, повторно добавлять его не нужно.
 При другой ссылке сначала выясни, к какому проекту относится существующий remote.
+
+Если этот репозиторий ранее был добавлен по HTTPS, переключи его на SSH,
+чтобы использовать уже настроенный ключ GitHub:
+
+```sh
+git remote set-url origin git@github.com:toximu/relay-lab.git
+git push -u origin main
+```
 
 Если Git просит настроить имя и email, укажи их локально через `git config user.name`
 и `git config user.email`; используй email или noreply-адрес из настроек своего GitHub.

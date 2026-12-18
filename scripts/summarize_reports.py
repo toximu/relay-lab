@@ -15,7 +15,7 @@ fields = ['file', 'profile', 'cycles_started', 'cycles_success', 'cycles_cancell
 summary = {'runs': {}, 'checks': {}, 'incomplete': {}, 'experiment_complete': False}
 rows = []
 for path in sorted(directory.glob('*.json')):
-    if path.stem not in ('smoke', 'churn', 'stop', 'negative') and not path.stem.startswith(('stable-', 'churn-', 'warmup-')):
+    if path.stem not in ('smoke', 'churn', 'stop', 'negative', 'downloaded-churn') and not path.stem.startswith(('stable-', 'churn-', 'warmup-')):
         continue
     try:
         data = json.loads(path.read_text())

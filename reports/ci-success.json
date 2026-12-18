@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/toximu/relay-lab",
+  "commit_short": "b570385",
+  "branch": "main",
+  "trigger": "push",
+  "status": "success",
+  "verify": "success",
+  "release": "skipped (branch push; tag required)",
+  "duration_s": 104,
+  "verify_duration_s": 102,
+  "artifacts_count": 2,
+  "evidence_source": "user-provided screenshot",
+  "screenshot": "docs/evidence/ci-success.png",
+  "run_url": null,
+  "provided_run_url": "https://github.com/toximu/relay-lab/actions/runs/50268563509",
+  "run_url_fetch_verified": false,
+  "status_source": "previous user-provided screenshot; linked run could not be fetched in this environment"
+}

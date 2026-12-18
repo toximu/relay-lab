@@ -120,6 +120,36 @@
       ],
       "validated": true
     },
+    "downloaded-churn.json": {
+      "file": "downloaded-churn.json",
+      "profile": "churn",
+      "cycles_started": 10,
+      "cycles_success": 10,
+      "cycles_cancelled": 0,
+      "allocated_total": 20,
+      "deleted_confirmed": 20,
+      "cleanup_unconfirmed": 0,
+      "echo_sent": 50,
+      "echo_verified": 50,
+      "echo_timeout": 0,
+      "echo_mismatch": 0,
+      "payload_bytes_verified": 12800,
+      "p50_ms": 200.78527400073654,
+      "p95_ms": 202.40211399959662,
+      "latency_n": 50,
+      "verified_goodput_Bps": 291.6853463130292,
+      "sent_datagrams": 220,
+      "actual_rate": 5.014744639625394,
+      "observation_s": 43.88290382700052,
+      "sha256": "f3ee07d3b1b2a8604e10b0eedb20e255e412751a6b5949e68b7b4e8d9d376864",
+      "allocation_lifetimes": [
+        60
+      ],
+      "refresh_lifetimes": [
+        600
+      ],
+      "validated": true
+    },
     "smoke.json": {
       "file": "smoke.json",
       "profile": "smoke",
@@ -487,5 +517,5 @@
   "experiment_complete": true,
   "missing_experiments": [],
   "server_log_last_allocation_count": 2,
-  "package_sha256": "b7d6cc3c5c603820817e23005c36a5fef4ab5d1ed980c7a08de2ba7451208f0a"
+  "package_sha256": "c088b95af067e39d998d52032c00a1a497ac04cfb11fbdcd7f6a095c7231502c"
 }

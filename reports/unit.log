@@ -32,6 +32,6 @@ test_permission_and_refresh (test_relaylab.TransactionTests.test_permission_and_
 test_retransmit_same_id (test_relaylab.TransactionTests.test_retransmit_same_id) ... ok
 
 ----------------------------------------------------------------------
-Ran 24 tests in 0.014s
+Ran 24 tests in 0.008s
 
 OK

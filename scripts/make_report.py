@@ -13,6 +13,7 @@ addresses = [e for e in current_churn['events'] if e['action'] == 'allocated'][:
 stable = [runs[f'stable-{i}.json'] for i in range(1, 4)]
 churn = [runs[f'churn-{i}.json'] for i in range(1, 4)]
 stop = runs['stop.json']
+downloaded = runs['downloaded-churn.json']
 mean_stable = mean(d['verified_goodput_Bps'] for d in stable)
 mean_churn = mean(d['verified_goodput_Bps'] for d in churn)
 
@@ -60,14 +61,14 @@ def table(headers, rows):
 page('RelayLab. Формы A–E')
 p('Учебный проект: контролируемая проверка TURN по UDP', 'Heading')
 p('Фамилия, имя: ____________________. Группа: __________. Обновлено: 18.12.2026.')
-p('Язык: Python 3.13.9. Сборка: scripts/build.py. Репозиторий: https://github.com/toximu/relay-lab. Commit SHA: ____________________. Ссылки на CI и выпуск v1.0 нужно добавить после публикации.')
-p('В последней серии P1 и P2 проверены все 300 echo. В P3 программа остановлена после двух echo и получила подтверждения удаления обеих allocations. Отрицательный тест без permission тоже пройден. CI и выпуск пакета в GitHub пока не проверялись.')
+p('Язык: Python 3.13.9. Сборка: scripts/build.py. Репозиторий: https://github.com/toximu/relay-lab. Commit CI: b570385. CI прошёл успешно. Ссылка на предоставленный запуск: https://github.com/toximu/relay-lab/actions/runs/50268563509. Выпуск v1.0: https://github.com/toximu/relay-lab/releases/tag/v1.0. Скачанный ZIP проверен по SHA-256; help, dry-run и Docker churn пройдены: 10 циклов, 50/50 echo, 20 подтверждений удаления.')
+p('В последней серии P1 и P2 проверены все 300 echo. В P3 программа остановлена после двух echo и получила подтверждения удаления обеих allocations. Отрицательный тест без permission тоже пройден. CI на коммите b570385 завершился успешно. Job release завершился успешно. Скачанный пакет прошёл help/dry-run и 10 циклов churn с 50/50 echo. Контейнер coturn и сеть release-check_lab удалены.')
 p('A1. План и границы решения', 'Heading')
 table(['Этап (план)', 'Рабочий результат', 'Риск и проверка'], [
  ('v0.1, дни 1–7', 'Compose, help/dry-run, Binding, auth и две allocations.', 'Smoke выполнен: 2 цикла, 4 разных allocations, 6/6 echo; reports/smoke.json. Unit auth/парсера пройдены.'),
  ('v0.2, дни 8–14', 'Permissions в обе стороны; случайный payload A → B → A.', 'Риск: echo идёт напрямую или неверно сравнивается. Код использует только UDP к coturn; byte compare/ID/duplicate проверены unit-тестом.'),
- ('v1.0, дни 15–21', '10 × 5 echo, Refresh/Delete, JSON, CI, пакет.', 'P2: 3×10 циклов, 150/150 echo, 60 delete ACK; P3: отмена и 2 delete ACK. Unit и упаковка пройдены; CI/release ожидаются.')])
-p('Таблица описывает план трёх этапов. Теги v0.1, v0.2 и v1.0 ещё не опубликованы.')
+ ('v1.0, дни 15–21', '10 × 5 echo, Refresh/Delete, JSON, CI, пакет.', 'P2: 3×10 циклов, 150/150 echo, 60 delete ACK; P3: отмена и 2 delete ACK. Unit, упаковка и CI пройдены; release опубликован; скачанный пакет проверен: SHA-256, help/dry-run, Docker churn 10×5 и очистка стенда.')])
+p('Таблица описывает план трёх этапов. Опубликован тег v1.0; отдельных исторических тегов v0.1 и v0.2 нет.')
 p('Код разделён на три основных файла: stun.py разбирает сообщения, client.py работает с TURN-сервером, cli.py запускает сценарии и считает результаты. Клиенты A и B работают последовательно в одном процессе. Budget задаёт общий темп отправки для обоих сокетов.')
 p('Используется стандартная библиотека Python. В проекте реализованы только нужные для задания части STUN/TURN: IPv4, UDP и long-term HMAC-SHA1. Поэтому отдельно проверены разбор сообщений и integrity. Обмен двух клиентов с coturn 4.6.3 подтверждён smoke и churn-прогонами.')
 
@@ -109,38 +110,39 @@ table(['Сценарий', 'Ожидание', 'Тест / фактически�
  ('401/438/integrity', 'Новый ID на auth, HMAC проверен; второй 438 завершает запрос.', 'TransactionTests; независимый RFC 5769 §2.2 fixture: PASS.'),
  ('Два клиента/relay', 'Разные source ports и relay transport addresses.', 'PASS: smoke.json; разные local/relay в events allocated.'),
  ('Две permissions', 'Каждая allocation разрешает relay другой.', 'PASS: unit и smoke; churn.json содержит 20 permissions.'),
- ('10+ payload', 'Все byte-to-byte совпадают; churn даёт 50.', 'PASS локально: churn.json, 50/50 verified; CI пока не запускался.'),
+ ('10+ payload', 'Все byte-to-byte совпадают; churn даёт 50.', 'PASS локально: churn.json, 50/50 verified. Job verify на GitHub тоже прошёл успешно.'),
  ('Порча/чужой ID/duplicate', 'mismatch / foreign / duplicate отдельно; verified не растёт.', 'EchoTests.test_byte_comparison_id_and_duplicates: PASS.'),
  ('Нет permission / peer', 'Без permission B не получает; неверный peer отклоняется.', 'PASS: negative.json, passed=true, cleanup_unconfirmed=0. Unit target/peer также пройден.'),
  ('Refresh и lifetime', 'Читается фактический положительный lifetime A/B.', 'PASS: 20 refreshed в churn.json, серверный lifetime=600 с; Allocate=60 с.'),
  ('10 циклов cleanup', '20 создано и 20 удалено, unknown=0; иначе остановка.', 'PASS: churn.json — 10 циклов, 20 allocations/20 delete, unknown=0.'),
  ('Лимиты и target', 'Публичный адрес, rate>20, budget и UDP>1200 отклоняются.', 'SafetyTests: PASS; cleanup reserve и запрет catch-up проверены.'),
  ('Ctrl+C/timeout', 'Новые операции прекращены; cleanup ≤10 с, без секретов.', 'PASS: stop.json — 2/2 echo, 1 cancelled cycle, 2 delete ACK; exit=1 ожидаем. Реальный SIGINT отдельно не проверялся.')])
-p('Связь требований с проверками: R1 — help/dry-run и SafetyTests; R2 — StunTests; R3 — TransactionTests; R4 — permissions и negative.json; R5 — EchoTests и relay-прогоны; R6 — churn и stop; R7 — сборка, JSON и проверка распакованного пакета. CI job называется verify; ссылка появится после запуска в GitHub.')
+p('Связь требований с проверками: R1 — help/dry-run и SafetyTests; R2 — StunTests; R3 — TransactionTests; R4 — permissions и negative.json; R5 — EchoTests и relay-прогоны; R6 — churn и stop; R7 — сборка, JSON и проверка распакованного пакета. Job verify успешно выполнен на b570385. Предоставленный запуск: https://github.com/toximu/relay-lab/actions/runs/50268563509. Скриншот — docs/evidence/ci-success.png; данные — reports/ci-success.json.')
 p('Свежие измерения сохранены в stable-1…3.json, churn-1…3.json и stop.json. Сводка — reports/metrics.csv. Файл local-validation-2026-12-17.json относится к первой проверке, когда Docker ещё был недоступен из среды Codex.')
 
 page('C. Сборка, CI и запускаемый пакет')
 table(['Поле', 'Ответ / команда'], [
  ('Чистая сборка', 'python3 -m unittest discover -s tests -v; python3 scripts/build.py. Нужен CPython 3.13.9; pip/IDE не требуются.'),
  ('Версии', 'CLI 1.0.0; Python 3.13.9; coturn/coturn:4.6.3; Python base 3.13.9-slim. Сторонних Python-пакетов нет; wrapper заменяет scripts/build.py.'),
- ('Pipeline', 'GitHub Actions: push/PR/manual → unit → build → распакованный пакет → Docker smoke → churn → upload. Release job только по тегу и после verify.'),
+ ('Pipeline', 'GitHub Actions на Ubuntu 24.04: unit → build → распакованный пакет → Docker smoke → churn → upload. Успешный запуск b570385: 1 мин 44 с, 2 артефакта. Release выполняется по тегу после verify.'),
  ('Smoke', '2 цикла × 3 echo, assertions JSON и no-permission negative. Запуск из распакованного пакета в новой папке CI.'),
  ('Длительные профили', 'workflow_dispatch experiments=true: P1×3, P2×3, P3; warm-up перед каждым. Только последовательно.'),
  ('Пакет', 'dist/relaylab-v1.0.zip: relaylab.pyz, README, LICENSE/THIRD_PARTY, Compose, Dockerfile, launcher scripts. Пакет выполняет код без сборки исходников.'),
- ('Тег/commit/URL', 'Репозиторий: github.com/toximu/relay-lab; локальная версия 1.0.0. Commit SHA, тег и ссылка на скачивание будут добавлены после загрузки и публикации.'),
+ ('Тег/commit/URL', 'Репозиторий: github.com/toximu/relay-lab; CLI 1.0.0. CI успешно проверил b570385. Тег v1.0 опубликован: https://github.com/toximu/relay-lab/releases/tag/v1.0. Скачивание, SHA-256 и Docker churn проверены: 10/10 циклов, 50/50 echo; стенд удалён.'),
  ('Хранение', 'CI artifacts retention-days=90, с учётом политики репозитория. Release хранится до удаления владельцем; минимум 30 дней нужно обеспечить после публикации.')])
 checksum = (root / 'dist/SHA256SUMS').read_text().split()[0]
-p('SHA-256 локального ZIP:', 'Bold')
+p(f'Проверка скачанного пакета заняла {downloaded["observation_s"]:.3f} с; p50/p95 = {downloaded["p50_ms"]:.3f}/{downloaded["p95_ms"]:.3f} мс, goodput = {downloaded["verified_goodput_Bps"]:.3f} Б/с. Docker подтвердил удаление контейнера coturn и сети release-check_lab.')
+p('SHA-256 скачанного выпуска v1.0:', 'Bold')
 p(checksum, 'Small')
 table(['Проверка пакета', 'Команда / статус'], [
- ('Новая папка + checksum', 'sha256sum --check SHA256SUMS; python3 -m zipfile -e relaylab-v1.0.zip relaylab-release. Локальная копия распакована; download из Release пока невозможен.'),
- ('Help и dry-run', 'python3 relaylab.pyz --help; python3 relaylab.pyz --dry-run. PASS для распакованного архива.'),
- ('Локальный coturn и echo', 'python3 scripts/lab.py churn. PASS: реальный Docker coturn, 50 проверенных echo.'),
- ('Refresh/churn/JSON', 'reports/churn.json: 10 success, 50 verified, 20 delete, unknown=0; 43.926 с, 220 датаграмм.'),
- ('Секреты', 'В архиве отсутствуют .env и pyc; проверено validate_local.py. Credentials генерируются после распаковки.')])
+ ('Новая папка + checksum', 'sha256sum --check SHA256SUMS; python3 -m zipfile -e relaylab-v1.0.zip relaylab-release. Файлы из Release v1.0 скачаны в Downloads и скопированы в release-check. SHA256SUMS совпал с вычисленным SHA-256; архив распакован в новую папку.'),
+ ('Help и dry-run', 'python3 relaylab.pyz --help; python3 relaylab.pyz --dry-run. PASS для скачанного и распакованного выпуска; результат reports/download-validation.json.'),
+ ('Локальный coturn и echo', 'Из папки release-check выполнено python3 scripts/lab.py churn. PASS: 10/10 циклов, 50/50 echo, cleanup_unconfirmed=0. Сборка исходников CLI не выполнялась.'),
+ ('Refresh/churn/JSON', 'Фактический результат: reports/downloaded-churn.json — 10 циклов, 50 проверенных echo, 20 подтверждённых удалений, unknown=0; 220 UDP-отправок.'),
+ ('Секреты', 'В скачанном архиве нет .env; пароль генерируется после распаковки. Код CLI совпал с проверенным исходником.')])
 
 page('D1. Эксперименты и метрики')
-p('Стенд: Docker coturn 4.6.3, digest в reports/images.json; Python 3.13.9, Linux 6.17.10, glibc 2.41, amd64. CPU локального хоста: AMD Ryzen 7 7840HS. Commit SHA пока отсутствует.')
+p('Стенд: Docker coturn 4.6.3, digest в reports/images.json; Python 3.13.9, Linux 6.17.10, glibc 2.41, amd64. CPU локального хоста: AMD Ryzen 7 7840HS. Локальные прогоны не записывали SHA; последующая проверка CI выполнена на b570385.')
 p('Размер каждого payload — 256 Б. Перед каждым измерением был отдельный короткий прогрев. Скрипт summarize_reports.py сверяет число исходов echo, уникальность ID, объём данных, процентили и подтверждения удаления.')
 table(['Профиль / повторы', 'Cycles; allocations created/deleted/unknown; echo', 'p50/p95; goodput по повторам'], [
  ('P1 stable ×3 — пройден', 'В каждом: 1 цикл; 2/2/0; echo 50/50/0/0 (sent/verified/timeout/mismatch); 12 800 Б; 112 UDP; n=50.', profile_metrics('stable')),
@@ -178,6 +180,7 @@ p('Как подтверждается удаление allocations?', 'Heading'
 p('Удаление выполняется Refresh(0) на том же сокете. Подписанный ответ с нулевым lifetime или ошибкой 437 подтверждает отсутствие allocation. Если ответа нет, программа пишет cleanup_unconfirmed и последний lifetime, затем не начинает следующую пару.')
 p(f'В основной серии P1/P2/P3 получены подтверждения всех 68 удалений; cleanup_unconfirmed=0. Это свидетельство со стороны клиента. Последний сохранённый серверный счётчик равен {validation["server_log_last_allocation_count"]}, а отдельного снимка после удаления нет, поэтому поле server_remainder_verified оставлено false. Общий вывод об отсутствии утечек требует серверных наблюдений в течение нескольких серий.')
 p('Вклад и использование ИИ', 'Heading')
+p('Дополнительно скачанный выпуск проверен на новой паре контейнеров: 20/20 delete ACK, unknown=0. Вывод Docker подтверждает удаление release-check-coturn-1 и release-check_lab. Это подтверждает завершение данного стенда, но не заменяет длительного наблюдения серверных метрик.')
 p('Личный вклад: запуск Docker-стенда, повторные прогоны, сохранение результатов и разбор ошибок запуска. При подготовке кода, тестов и пояснений использовался ИИ. Результаты проверены запуском на локальном стенде.')
 p('Сторонних Python-пакетов нет. Код проекта — MIT; Python — PSF; coturn — BSD-3-Clause. Сервер загружается отдельным Docker-образом.')
 p('Самопроверка и следующая проверка', 'Heading')
@@ -186,9 +189,9 @@ table(['Проверка', 'Состояние'], [
  ('STUN/auth/limiter/echo logic', '24 unit-теста пройдены. Это не интеграционная проверка.'),
  ('Реальный relay и churn', 'PASS: smoke 6/6, churn 50/50; отсутствие permission проверено negative.json.'),
  ('P1/P2/P3 и серверные ресурсы', 'Серия завершена: 300/300 echo в P1/P2, 2/2 в P3, 68 подтверждений удаления. Независимый снимок серверного остатка не сделан.'),
- ('Репозиторий, теги и release', 'Требуют публикации в собственном репозитории и заполнения реальных URL/SHA.'),
- ('Следующий шаг', 'Загрузить проект в github.com/toximu/relay-lab по docs/PUBLISH.md, получить успешный CI и опубликовать v1.0. Проверить скачанный пакет и заполнить ссылки.')])
-p('Перед сдачей остаётся заполнить имя и группу, добавить ссылки на репозиторий и CI, опубликовать пакет и проверить скачанный выпуск.')
+ ('Репозиторий, теги и release', 'Репозиторий загружен, verify успешен на b570385. Выпуск v1.0 опубликован: https://github.com/toximu/relay-lab/releases/tag/v1.0. Скачанный ZIP, SHA-256, help/dry-run и Docker churn проверены; 50/50 echo и 20 удалений подтверждены.'),
+ ('Следующий шаг', 'Заполнить имя и группу, сохранить PDF и загрузить итоговый отчёт с reports в репозиторий. Тег v1.0 уже опубликован.')])
+p('Перед сдачей остаётся заполнить имя и группу и сохранить PDF. Исходные данные находятся в reports и в отдельном архиве RelayLab-reports.zip.')
 
 page('Приложение. Проверяемые команды и свидетельства')
 p('1. Локальная сборка и проверка', 'Heading')
@@ -199,7 +202,7 @@ p('python3 scripts/lab.py smoke\npython3 scripts/lab.py churn\npython3 scripts/l
 p('Smoke проверяет две пары и шесть echo, затем no-permission. Churn проверяет 10 циклов ×5 echo. Experiments сохраняет stable-1…3.json, churn-1…3.json, stop.json, отдельные warm-up отчёты, images.json и coturn.log. Scripts возвращают ошибку при неподтверждённом cleanup.')
 p('3. Проверка дистрибутива', 'Heading')
 p('sha256sum --check SHA256SUMS\npython3 -m zipfile -e relaylab-v1.0.zip relaylab-release\ncd relaylab-release\npython3 relaylab.pyz --help\npython3 relaylab.pyz --dry-run\npython3 scripts/lab.py churn')
-p('В GitHub Actions эта последовательность выполняется после build. Реальный download преподавателем требует URL опубликованного release; локальная распаковка download не заменяет.')
+p('В GitHub Actions эта последовательность выполняется после build. Опубликованный выпуск: https://github.com/toximu/relay-lab/releases/tag/v1.0. Скачивание, SHA-256, help/dry-run и Docker churn проверены. Фактический отчёт — reports/downloaded-churn.json; контейнер и сеть стенда удалены.')
 p('4. Файлы для проверки', 'Heading')
 table(['Файл', 'Что подтверждает'], [
  ('relaylab/stun.py', 'Header/TLV/XOR, HMAC-SHA1, fingerprint, ошибки.'),

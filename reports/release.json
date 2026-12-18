@@ -1,0 +1,19 @@
+{
+  "tag": "v1.0",
+  "release_url": "https://github.com/toximu/relay-lab/releases/tag/v1.0",
+  "workflow_run_url": "https://github.com/toximu/relay-lab/actions/runs/50268563509",
+  "release_job": "success",
+  "status_source": "user confirmation in conversation",
+  "independent_web_fetch": false,
+  "archive_url": "https://github.com/toximu/relay-lab/releases/download/v1.0/relaylab-v1.0.zip",
+  "checksums_url": "https://github.com/toximu/relay-lab/releases/download/v1.0/SHA256SUMS",
+  "download_verified": true,
+  "archive_sha256": "c088b95af067e39d998d52032c00a1a497ac04cfb11fbdcd7f6a095c7231502c",
+  "downloaded_package_churn_verified": true,
+  "downloaded_churn_report": "reports/downloaded-churn.json",
+  "docker_teardown": {
+    "coturn_container_removed": true,
+    "network_removed": true,
+    "source": "user-provided terminal output"
+  }
+}

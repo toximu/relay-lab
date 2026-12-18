@@ -1,0 +1,43 @@
+{
+  "archive": "relaylab-v1.0.zip",
+  "release_url": "https://github.com/toximu/relay-lab/releases/tag/v1.0",
+  "download_source": "user downloaded the release assets to Downloads",
+  "expected_sha256": "c088b95af067e39d998d52032c00a1a497ac04cfb11fbdcd7f6a095c7231502c",
+  "actual_sha256": "c088b95af067e39d998d52032c00a1a497ac04cfb11fbdcd7f6a095c7231502c",
+  "checksum_ok": true,
+  "zip_integrity_ok": true,
+  "extracted_to": "release-check",
+  "runtime_sources_match_workspace": true,
+  "build_script_absent": true,
+  "checks": [
+    {
+      "arguments": [
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": "1.0.0"
+    },
+    {
+      "arguments": [
+        "--help"
+      ],
+      "exit_code": 0,
+      "output": "usage: relaylab.pyz [-h] [--version] [--server SERVER]\n                    [--allowed-ip ALLOWED_IP]\n                    [--profile {churn,stable,smoke,stop,warmup}] [--rate RATE]\n                    [--duration DURATION] [--budget BUDGET]\n                    [--payload-size PAYLOAD_SIZE] [--report REPORT]\n                    [--dry-run]\n\nRelayLab: два TURN-клиента, relay echo и cleanup.\n\noptions:\n  -h, --help            show this help message and exit\n  --version             show program's version number and exit\n  --server SERVER\n  --allowed-ip ALLOWED_IP\n  --profile {churn,stable,smoke,stop,warmup}\n  --rate RATE           общий UDP rate, 1..20, без всплесков\n  --duration DURATION   новые операции, 1..60 секунд\n  --budget BUDGET       все UDP-отправки, 120..1000\n  --payload-size PAYLOAD_SIZE\n                        64..512 байт, включая ID\n  --report REPORT\n  --dry-run             проверить параметры без DNS и UDP"
+    },
+    {
+      "arguments": [
+        "--dry-run"
+      ],
+      "exit_code": 0,
+      "output": "{\"profile\": \"churn\", \"rate\": 5, \"payload_size\": 256, \"network_used\": false, \"version\": \"1.0.0\"}"
+    }
+  ],
+  "docker_churn_verified": true,
+  "downloaded_package_churn_verified": true,
+  "downloaded_churn_report": "reports/downloaded-churn.json",
+  "docker_teardown": {
+    "coturn_container_removed": true,
+    "network_removed": true,
+    "source": "user-provided terminal output"
+  }
+}
