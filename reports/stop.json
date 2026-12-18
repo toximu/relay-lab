@@ -1,0 +1,205 @@
+{
+  "version": "1.0.0",
+  "runtime": "3.13.9",
+  "os": "Linux-6.17.10-100.fc41.x86_64-x86_64-with-glibc2.41",
+  "profile": "stop",
+  "rate_limit": 5,
+  "payload_size": 256,
+  "cycles_started": 1,
+  "cycles_success": 0,
+  "cycles_failed": 0,
+  "cycles_cancelled": 1,
+  "allocated_total": 2,
+  "deleted_confirmed": 2,
+  "cleanup_unconfirmed": 0,
+  "allocation_unknown": 0,
+  "active_peak": 2,
+  "events": [
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "4b3148576e4e5ed337774ec2"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "47b94f4b617c00e78cf9e2a3"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "6eb4090ddd6d88d118b32b14"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        60904
+      ],
+      "relay": [
+        "172.30.0.2",
+        49163
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "3675cca7342c7746129fe8ec"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "adb5140fcb7193f2496bb013"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "7d26c18077494195b9fab22a"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        37106
+      ],
+      "relay": [
+        "172.30.0.2",
+        49168
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "e048f1cdc710249c9dd16338"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49168
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "3274a0f0a8003bd9280296f4"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49163
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "39452ffecef10bf2302ab9c8"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "7c750fed0144d1ec583ab24d"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    }
+  ],
+  "echo_records": [
+    {
+      "id": "524c51315ac751a073dbcf230000000000000000",
+      "sha256": "0bdbd10adec31bcfc50440992d70aee876aa819c2a4bc491769a7438e7666a93",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.68214000002627
+    },
+    {
+      "id": "524c51315ac751a073dbcf230000000000000001",
+      "sha256": "5de219755574bd3e29dea3b70c498e921518da23b6b4562d4ce2d12a24fc8613",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.7109539999874
+    }
+  ],
+  "latency_ms": [
+    200.68214000002627,
+    200.7109539999874
+  ],
+  "payload_bytes_sent": 512,
+  "payload_bytes_verified": 512,
+  "stop_reason": "cancelled or deadline reached",
+  "echo_sent": 2,
+  "echo_verified": 2,
+  "echo_timeout": 0,
+  "echo_mismatch": 0,
+  "echo_duplicate": 0,
+  "echo_foreign": 0,
+  "echo_cancelled": 0,
+  "server": [
+    "172.30.0.2",
+    3478
+  ],
+  "observation_s": 2.6129661340000894,
+  "send_window_s": 2.6034890700002506,
+  "sent_datagrams": 14,
+  "actual_rate": 5.377399183780192,
+  "udp_destinations": [
+    [
+      "172.30.0.2",
+      3478
+    ]
+  ],
+  "verified_goodput_Bps": 195.94589969530102,
+  "echo_success_rate": 1.0,
+  "latency_n": 2,
+  "p50_ms": 200.68214000002627,
+  "p95_ms": 200.7109539999874,
+  "active_client_remainder": 0,
+  "server_remainder_verified": false,
+  "ok": false
+}

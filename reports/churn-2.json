@@ -1,0 +1,2035 @@
+{
+  "version": "1.0.0",
+  "runtime": "3.13.9",
+  "os": "Linux-6.17.10-100.fc41.x86_64-x86_64-with-glibc2.41",
+  "profile": "churn",
+  "rate_limit": 5,
+  "payload_size": 256,
+  "cycles_started": 10,
+  "cycles_success": 10,
+  "cycles_failed": 0,
+  "cycles_cancelled": 0,
+  "allocated_total": 20,
+  "deleted_confirmed": 20,
+  "cleanup_unconfirmed": 0,
+  "allocation_unknown": 0,
+  "active_peak": 2,
+  "events": [
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "5808b92eb996753f7973a853"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "b8ef6e7286b43725e5e72f40"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "4e4377ab9ffacb0793b9a61d"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        56797
+      ],
+      "relay": [
+        "172.30.0.2",
+        49173
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "6c3eb7a34f37e4ed2a19bc9b"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "66817bc2fb7a22d5c4684568"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "6dc46b48c9b7158a52439d65"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        39120
+      ],
+      "relay": [
+        "172.30.0.2",
+        49172
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "9064aea46c19f2891e7bde7f"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49172
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "2d0872c1e6e8af1a6ba2f325"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49173
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "3d1fb65a8310cbd7127235b0"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "628517a10cf87b574ef0fdef"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "d1ec19d5394f37b7368e1c0b"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "d43ceb97d3d9861ea34054e9"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "f3bf8ec6eda0445b7a7b607b"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "ac0c2c5876be03eeed5a4124"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "05bed4b6db3db32fd38cd89a"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        33560
+      ],
+      "relay": [
+        "172.30.0.2",
+        49165
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "d6f84df5c24e5511488b0fbf"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "e46e11b587653789ebe520e6"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "eb5996295a26e4e4cd68a658"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        46709
+      ],
+      "relay": [
+        "172.30.0.2",
+        49177
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "d7900790190d953f8bfa4fff"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49177
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "0f7a00a731cc57d35479334a"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49165
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "3020a8cca426b5910730fb7e"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "38573d2dd19eeb59cecac7ba"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "2cbaa215e1a63f900a72f627"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "71029ab0e53174ca412a71bb"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "3e6a654262159346983dcfd3"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "fb2842b60ed375cb89430c68"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "1e45560a636bb36c742a1c44"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        57342
+      ],
+      "relay": [
+        "172.30.0.2",
+        49163
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "0df1ef378b79027deef193bc"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "8825a4ce5bfae7811312f975"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "5881c52cc27aba1040886622"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        57869
+      ],
+      "relay": [
+        "172.30.0.2",
+        49168
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "f5e7ae965f0249c746446241"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49168
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "c8be5dfb12804559dd596287"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49163
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "f1e7136f65423b00f98bf43f"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "5d5ab87f99b15148cad4801d"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "ed8cecf3c0214e405ffadf67"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "99b02d78aa412e4001331434"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "118cb1679df6fc83312bc20b"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "e3680615aa17ffe982df422a"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "8edac204afe01803cccd2268"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        56089
+      ],
+      "relay": [
+        "172.30.0.2",
+        49176
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "a87a688b24d7eba1b7d8aea7"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "e4c785f5e3bac48f3a894e8f"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "465a40e80c3ff28ebed6ce07"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        44443
+      ],
+      "relay": [
+        "172.30.0.2",
+        49169
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "c777e4a947dd488bf2781a0a"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49169
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "b2d6366c8008b4b04be1ea0c"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49176
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "b823bc40f4830abeff79d891"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "93bd48758c4a93c8fc0c1118"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "d8fbb81f94818c8fb42c25d6"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "49b87d3207d2985bdea8259f"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "4b9c21bc504adcc99503b531"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "4e1437dfb1e526bdc890a901"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "26ca7996e93328a4fb0db2c3"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        43003
+      ],
+      "relay": [
+        "172.30.0.2",
+        49162
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "768146cedc54425864011aef"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "45ae004e0abd478d4ae6d04f"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "e32e365e2f2cbe05dfe68217"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        51294
+      ],
+      "relay": [
+        "172.30.0.2",
+        49171
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "23271cc240fab8f29214ce8b"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49171
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "1e3093c2a317c05df756f979"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49162
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "cd4b2e11c2e6a7e0d72f8be0"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "f73ea9bf9ccec09e3ab66f66"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "990941acd56c4d6e887187f9"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "332f8dac2847c7d7b200eae2"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "90be8e326ef513e8daf1e140"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "00983cfd823bc1eea4d3b869"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "aa5ea34405d7770454d6c5cb"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        34355
+      ],
+      "relay": [
+        "172.30.0.2",
+        49167
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "467380039e2d693db9f189c6"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "4f3654f428dd7ad06edff2f6"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "476aa999379e28e663e7e492"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        43123
+      ],
+      "relay": [
+        "172.30.0.2",
+        49160
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "158134efacb7caf470c2052f"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49160
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "ab75eb61dad1ac4777e17bf5"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49167
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "5dd1bf7e77724423c0d33af7"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "0a58899ab5d4c02ed1dd146c"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "f5b4cbd61a7cb61b1bf680a5"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "56d247ab7701193872fa98e7"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "9edc2204ff705cce0d0db8b2"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "051ccf1567ab2ef77584fa62"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "163db10bdabf8847169a0d38"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        37393
+      ],
+      "relay": [
+        "172.30.0.2",
+        49170
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "bc3cc3d661c3e99ca0eafdc1"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "821a1551da8fd7859ca2bf0d"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "7a2afb1780f84694dee7cb22"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        51193
+      ],
+      "relay": [
+        "172.30.0.2",
+        49175
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "cd6d335609722c159cc6df7a"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49175
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "a314c4cf43f5b1c4b5c1dc4a"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49170
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "3493d6a9407639b3d9b260e7"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "e54ce7d0ee7a1a64ab4696e2"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "0ba407a590da51fb6d5df047"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "5fd904efc472117a925c202f"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "ae8c83dd0c39bca85e67338e"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "5c30b1b7ef5e118cadab5a32"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "93202f59792bda3010b89b17"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        47618
+      ],
+      "relay": [
+        "172.30.0.2",
+        49179
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "a40254831cf686452a4390a8"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "97abfd9a10850366d72c668c"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "b9344b15af9d8326c3eafd0b"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        50237
+      ],
+      "relay": [
+        "172.30.0.2",
+        49161
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "235b9261be9b73aad898da67"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49161
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "046b1e48d8a2ab9316a7b552"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49179
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "27b27b50d6b8e37ab7d4e457"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "88b5e6a24c86c9bebfd46ceb"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "5b514aafb41b81f9617c20ea"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "6c96b999765043eb15ce1678"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "3db008dcd1dedb2754f6f5eb"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "346b1fe0f62bee1f4224cf58"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "fd38d6223e6b3c0b08fca553"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        47696
+      ],
+      "relay": [
+        "172.30.0.2",
+        49164
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "4e41c9a075fa0c3676fdba74"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "849baef9c80dcdd814846430"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "a441a01ef38132273cc09c78"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        60544
+      ],
+      "relay": [
+        "172.30.0.2",
+        49166
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "8d092f8d7f7d939c7be8c987"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49166
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "2da31c21de73717ed012832e"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49164
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "a474bbef6f6a832c8065f9f9"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "5da281d0c34348f466bc6a38"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "b6ec2b3940e9e4876bf882c9"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "8c866e0eede8c603598d82b6"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "7f17832e51706c9504baf8a6"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "6230bc2c951b300acc03ec88"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "c56a9ff1d8fe73cb94228843"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        60456
+      ],
+      "relay": [
+        "172.30.0.2",
+        49174
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "1ed7a9b4eba4fc7d9331b2e2"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "c85cd8f483f4f431aff7d22c"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "6e174caa73f473e3d02a2bb2"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        46410
+      ],
+      "relay": [
+        "172.30.0.2",
+        49178
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "89add45d1afed55b682763f0"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49178
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "070a1d91e31a82004d425068"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49174
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "350043d6e99bb9771c77ddd8"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "52e3ea49f69ba588ed1d3e7c"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "341c7a5160baf9a39628886d"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "5b8d1644bd00989290967387"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    }
+  ],
+  "echo_records": [
+    {
+      "id": "524c5131eb9b431c3cad539e0000000000000000",
+      "sha256": "4f620d4b7981e2907c47030aee991a68d46042e99a008194289b51ae4354ac84",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.81311600006302
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000000000001",
+      "sha256": "b9ae8212b172dcdf45face22ef4d708b798d8132289f10c4567ccd59e85beedd",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.73705400045583
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000000000002",
+      "sha256": "07cbe27f5d7ddc63b6bff1d0c52a46cc0a418a423f746e92ee69f43d467f931f",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.6963869998799
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000000000003",
+      "sha256": "afea8aff57462a937ca3c8d1bc49c82828339792ef6fc6c1e85b088f3c1bfc25",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.54693600013707
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000000000004",
+      "sha256": "3362c31aa81411a34c325f6caa051201ec36f55680d719a7b9d6a0f238487b60",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.66396599941072
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000100000000",
+      "sha256": "2ce2ac01154ec8cdbf419840a4430380b5bfbf6e39cecc9a55b92beed8993be6",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.645221000741
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000100000001",
+      "sha256": "269f5b783d5e4b1baa7a7b5faa2e5a1800afb3453d5d9c1c85caf8eabf232bbd",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.55978999971558
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000100000002",
+      "sha256": "d13bdebbbf6e666ce5f6fa8ac4663881402ecd9bab6c4dc6b7d80e5a9cc6abf9",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.63075399957597
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000100000003",
+      "sha256": "0434822014c9b110bf097d7599c3612755537dc3c585b9c3f8e476860d8a666e",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 201.19861800048966
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000100000004",
+      "sha256": "7a6c8498e4a68f756e628d7cee0e4b090d6f8556a66cb9775f83dadbcf53bf0b",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.72738500039122
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000200000000",
+      "sha256": "bae317754099b78a3df28cc51543972a6f74a0a09eda1893dbe626e67ed68658",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.5980730000374
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000200000001",
+      "sha256": "588174b92853cb6d6b7ab416e6280b258e0a3921256d4ec628f8d93911172e62",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.62688699999853
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000200000002",
+      "sha256": "4bc2c5d5d644d0f7a96d66839b6d1253883335dd9e2706aab8abdb810b6c4563",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 201.02429100006702
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000200000003",
+      "sha256": "a81d3cf91ca291c3dd3d9ec54f83b9c6fa71ff550ae6496b514e21d19ed97490",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.66889499958052
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000200000004",
+      "sha256": "9f4c4addf3d0dbf88f580d0ddd3108ebb5135da5672053cefaf7e861627ac7e4",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.51149099981558
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000300000000",
+      "sha256": "a1da7885027ebc0910cac272f638a5eea4b0b8611a3163cffb74849f06d450ff",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.59328400020604
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000300000001",
+      "sha256": "a923131b6ec584412a9986d73d721701144aceb441248c9a30b97c388b47072f",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.39916000041558
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000300000002",
+      "sha256": "e61fdbb37dfddba12a82c4ce01de1dd59587fdde3b19bc2ef3701fab25bd9837",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.60276100048213
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000300000003",
+      "sha256": "fa3e4940caf4feed485b66a0fc65ee5d872a9810e53d22e066b15ea415674e91",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.63840800048638
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000300000004",
+      "sha256": "2cc02fd553f1818591afe98b28ea0df6192a428468511580f4e5502105b7b740",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.59943500018562
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000400000000",
+      "sha256": "1b0afb39f85199d7d57b49edd756e1a82af195bb17d60994175f595d53d70b8d",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.4647029998523
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000400000001",
+      "sha256": "607795ca4d1deef7d1d93e2e5899b7f4a355eb191f59b78c0427cde503514efe",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 201.20317700002488
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000400000002",
+      "sha256": "38c4b7f781ac01f376ea5887b84217a6bf2e7838f632668fad484eb312b829a8",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.81780500004243
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000400000003",
+      "sha256": "80c3fa1fc586c30e9ac99a8472b0ce3143fe563061bf5fad9db7ebf16dc62396",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.6094739999753
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000400000004",
+      "sha256": "1f26075306495c742876dc8c4a6b238cc574494d7464defa84a508d846d3f165",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.79766700018808
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000500000000",
+      "sha256": "8871da587372746975f5a37164ef043f7ca6da0f54aecaa793feab40c52810fd",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.50406599966664
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000500000001",
+      "sha256": "db120e1552487dad5b77b37941e1f4bf347ee82750963f739d618a04b6aa229f",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.60777999970014
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000500000002",
+      "sha256": "b897c6e4b413d4d43bb46c7f4fd748913dd8f53e38c61aaa3340d6b419d7ef91",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.75348400041548
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000500000003",
+      "sha256": "fc2607a3f03b59370b3cec181ebde0ed208dd47c719504e342d3b859f5f1db1f",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.44004600003973
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000500000004",
+      "sha256": "1d9a0400cc9c3095bd73118f8daef8fef55ed2569628d3a14e30b362d96c9e8b",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 201.37070100008714
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000600000000",
+      "sha256": "5795054c6ce9364e9752699afcd4b9b263e47389e5af7ccdb692b340cae6f021",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.76675899963448
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000600000001",
+      "sha256": "a1b8753694573ce7d2cf1abf33eecd854654d02ca7dcd8bd51c8787e036ece3e",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.8459770004265
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000600000002",
+      "sha256": "5e47ab19b724f0c5a69c0ef9b3c8a508f5b63be28b8f99270efbb8e805781468",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.5331109994586
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000600000003",
+      "sha256": "16b597328b176c1cacf32126e5a929c96fd484b3c522dc4a466a0f25967b0a3f",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.80805599991436
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000600000004",
+      "sha256": "f935345c7a8781cf93e5fe767434b34f34afbdf59942e1003c5dc624617278ca",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.67254200057505
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000700000000",
+      "sha256": "aaf74e923503d7d4e1ce519d187fe7751df81ca3bf1d54f25199ac429b4195fa",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.89394700062257
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000700000001",
+      "sha256": "1bd8790a3ca12afe4ff073c15f89c659d1879102c46061d4378828815319e645",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.65083100053016
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000700000002",
+      "sha256": "14fce078e6303933de9aff289e0345a4be02890220e3b0e5914481a362f85210",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.68388399977266
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000700000003",
+      "sha256": "9d127aab847a0d708dd75c17724cc4afc2826681f103347db67d939196a69b28",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 201.10953099992912
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000700000004",
+      "sha256": "617f3ec50b5021b8a200aa6a05d2d74918ead9935c053f890dfa71ba53c8241b",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 201.59148499988078
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000800000000",
+      "sha256": "e400107cc7360ab744d67fb609d323f6e8e57288f044d9d2762740fc92a2d7a1",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.75646900022548
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000800000001",
+      "sha256": "dd496305fa1b2a1c98a40bafde163fac8ebcb45fd0a6c45e1b09263febf1e4a2",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.5037959997935
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000800000002",
+      "sha256": "46d2237b0dae488b53ebd55cafd0b3c20c44875e5a97afce707697bafc8cc16d",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.52774099985982
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000800000003",
+      "sha256": "ff3073f5aed1c71153e87037c3230b320817ebc07cb33c3fe4dd7bde4ba12464",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.9640579999541
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000800000004",
+      "sha256": "0fe39bf269dcd1ec5b47770688fe9d9a2f22938b4dffd2deca05b1dca5068607",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 201.25853100034874
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000900000000",
+      "sha256": "51757f1b86062e3a9313fe8b19f6f414d735db97c6cbfde7bf868eefba8aa5d1",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.5959289999737
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000900000001",
+      "sha256": "15ca7f5260bc48169aca7a62b2794975df923d9e009a7b0b8a6492c492e084ae",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.9661629999755
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000900000002",
+      "sha256": "ca74daed938729e4b6f15bcb9f5a39b468dd461e8aab57fa5aaecc4edde88747",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.63931999993656
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000900000003",
+      "sha256": "72b87459a8cff1f9eb44af92fcd8725b395a2a9bc0282de570e48ba6c4aef0a9",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.4658739997467
+    },
+    {
+      "id": "524c5131eb9b431c3cad539e0000000900000004",
+      "sha256": "f01c8b3233c8867995d0ad1353e6bc6fbe9690f76b30eab2698193a9ab4ac2a9",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.58783300009964
+    }
+  ],
+  "latency_ms": [
+    200.81311600006302,
+    200.73705400045583,
+    200.6963869998799,
+    200.54693600013707,
+    200.66396599941072,
+    200.645221000741,
+    200.55978999971558,
+    200.63075399957597,
+    201.19861800048966,
+    200.72738500039122,
+    200.5980730000374,
+    200.62688699999853,
+    201.02429100006702,
+    200.66889499958052,
+    200.51149099981558,
+    200.59328400020604,
+    200.39916000041558,
+    200.60276100048213,
+    200.63840800048638,
+    200.59943500018562,
+    200.4647029998523,
+    201.20317700002488,
+    200.81780500004243,
+    200.6094739999753,
+    200.79766700018808,
+    200.50406599966664,
+    200.60777999970014,
+    200.75348400041548,
+    200.44004600003973,
+    201.37070100008714,
+    200.76675899963448,
+    200.8459770004265,
+    200.5331109994586,
+    200.80805599991436,
+    200.67254200057505,
+    200.89394700062257,
+    200.65083100053016,
+    200.68388399977266,
+    201.10953099992912,
+    201.59148499988078,
+    200.75646900022548,
+    200.5037959997935,
+    200.52774099985982,
+    200.9640579999541,
+    201.25853100034874,
+    200.5959289999737,
+    200.9661629999755,
+    200.63931999993656,
+    200.4658739997467,
+    200.58783300009964
+  ],
+  "payload_bytes_sent": 12800,
+  "payload_bytes_verified": 12800,
+  "stop_reason": null,
+  "echo_sent": 50,
+  "echo_verified": 50,
+  "echo_timeout": 0,
+  "echo_mismatch": 0,
+  "echo_duplicate": 0,
+  "echo_foreign": 0,
+  "echo_cancelled": 0,
+  "server": [
+    "172.30.0.2",
+    3478
+  ],
+  "observation_s": 43.87161643899981,
+  "send_window_s": 43.86131794500034,
+  "sent_datagrams": 220,
+  "actual_rate": 5.0158091527452004,
+  "udp_destinations": [
+    [
+      "172.30.0.2",
+      3478
+    ]
+  ],
+  "verified_goodput_Bps": 291.76039177397166,
+  "echo_success_rate": 1.0,
+  "latency_n": 50,
+  "p50_ms": 200.65083100053016,
+  "p95_ms": 201.25853100034874,
+  "active_client_remainder": 0,
+  "server_remainder_verified": false,
+  "ok": true
+}

@@ -1,0 +1,37 @@
+{"profile": "churn", "rate": 5, "payload_size": 256, "network_used": false, "version": "1.0.0"}
+test_active_cli_blocks_cleanup_without_deleting_anything (test_lab.LabCleanupTests.test_active_cli_blocks_cleanup_without_deleting_anything) ... ok
+test_no_stale_containers_needs_no_remove (test_lab.LabCleanupTests.test_no_stale_containers_needs_no_remove) ... ok
+test_removes_created_exited_and_dead_in_this_project_only (test_lab.LabCleanupTests.test_removes_created_exited_and_dead_in_this_project_only) ... ok
+test_byte_comparison_id_and_duplicates (test_relaylab.EchoTests.test_byte_comparison_id_and_duplicates) ... ok
+test_echo_timeout_and_cancel_balance (test_relaylab.EchoTests.test_echo_timeout_and_cancel_balance) ... ok
+test_nearest_rank (test_relaylab.EchoTests.test_nearest_rank) ... ok
+test_budget_reserve_cleanup_and_size (test_relaylab.SafetyTests.test_budget_reserve_cleanup_and_size) ... ok
+test_cancel_deadline_and_cleanup (test_relaylab.SafetyTests.test_cancel_deadline_and_cleanup) ... ok
+test_dns_exactly_one_allowed_ipv4 (test_relaylab.SafetyTests.test_dns_exactly_one_allowed_ipv4) ... ok
+test_limiter_no_burst_or_catchup (test_relaylab.SafetyTests.test_limiter_no_burst_or_catchup) ... ok
+test_parameter_limits_and_dry_run_no_socket (test_relaylab.SafetyTests.test_parameter_limits_and_dry_run_no_socket) ... usage: python -m unittest [-h] [--version] [--server SERVER]
+                          [--allowed-ip ALLOWED_IP]
+                          [--profile {churn,stable,smoke,stop,warmup}]
+                          [--rate RATE] [--duration DURATION]
+                          [--budget BUDGET] [--payload-size PAYLOAD_SIZE]
+                          [--report REPORT] [--dry-run]
+python -m unittest: error: rate=1..20, duration=1..60, budget=120..1000, payload-size=64..512
+ok
+test_target_rejected_before_dns (test_relaylab.SafetyTests.test_target_rejected_before_dns) ... ok
+test_error_and_uint_validation (test_relaylab.StunTests.test_error_and_uint_validation) ... ok
+test_header_methods_classes_tlv_padding (test_relaylab.StunTests.test_header_methods_classes_tlv_padding) ... ok
+test_integrity_encoder_independent_hmac (test_relaylab.StunTests.test_integrity_encoder_independent_hmac) ... ok
+test_invalid_headers_and_tlv (test_relaylab.StunTests.test_invalid_headers_and_tlv) ... ok
+test_required_optional_and_duplicates (test_relaylab.StunTests.test_required_optional_and_duplicates) ... ok
+test_rfc5769_response_integrity_and_fingerprint (test_relaylab.StunTests.test_rfc5769_response_integrity_and_fingerprint) ... ok
+test_xor_known_value (test_relaylab.StunTests.test_xor_known_value) ... ok
+test_401_438_new_ids_and_integrity (test_relaylab.TransactionTests.test_401_438_new_ids_and_integrity) ... ok
+test_438_retry_is_bounded_and_redirect_denied (test_relaylab.TransactionTests.test_438_retry_is_bounded_and_redirect_denied) ... ok
+test_correlation_ignores_wrong_id_and_method (test_relaylab.TransactionTests.test_correlation_ignores_wrong_id_and_method) ... ok
+test_permission_and_refresh (test_relaylab.TransactionTests.test_permission_and_refresh) ... ok
+test_retransmit_same_id (test_relaylab.TransactionTests.test_retransmit_same_id) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.014s
+
+OK

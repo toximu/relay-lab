@@ -1,0 +1,77 @@
+name: RelayLab
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      experiments:
+        type: boolean
+        default: false
+        description: Run P1 x3, P2 x3 and P3
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13.9'
+      - name: Unit tests
+        run: |
+          mkdir -p reports
+          python -m unittest discover -s tests -v > reports/unit.log 2>&1
+      - name: Build and verify package
+        run: |
+          python scripts/build.py
+          cd dist
+          sha256sum --check SHA256SUMS
+          mkdir /tmp/relaylab-package
+          python -m zipfile -e relaylab-v1.0.zip /tmp/relaylab-package
+          cd /tmp/relaylab-package
+          python relaylab.pyz --help
+          python relaylab.pyz --dry-run
+          python scripts/lab.py smoke
+          cp reports/*.json "$GITHUB_WORKSPACE/reports/"
+      - name: Churn acceptance
+        run: python scripts/lab.py churn
+      - name: Manual experiments
+        if: github.event_name == 'workflow_dispatch' && inputs.experiments
+        run: python scripts/lab.py experiments
+      - name: Logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: |
+            reports/
+            /tmp/relaylab-package/reports/
+          retention-days: 90
+      - name: Distribution
+        uses: actions/upload-artifact@v4
+        with:
+          name: relaylab-v1.0
+          path: |
+            dist/relaylab-v1.0.zip
+            dist/SHA256SUMS
+          retention-days: 90
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: relaylab-v1.0
+          path: dist
+      - name: Publish verified package
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: gh release create "$RELEASE_TAG" dist/relaylab-v1.0.zip dist/SHA256SUMS --title "$RELEASE_TAG" --notes 'RelayLab. Инструкция запуска внутри ZIP. Python 3.13.9 и Docker Compose.'

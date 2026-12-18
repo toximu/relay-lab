@@ -1,0 +1,28 @@
+services:
+  coturn:
+    image: coturn/coturn:4.6.3
+    entrypoint: ["/bin/sh", "/opt/start-turn.sh"]
+    environment:
+      TURN_USERNAME: ${TURN_USERNAME:-student}
+      TURN_PASSWORD: ${TURN_PASSWORD:?Run python3 scripts/init_env.py first}
+    volumes:
+      - ./docker/turnserver.conf:/etc/coturn/turnserver.conf:ro
+      - ./docker/start-turn.sh:/opt/start-turn.sh:ro
+    networks:
+      lab:
+        ipv4_address: 172.30.0.2
+  cli:
+    build: .
+    environment:
+      TURN_USERNAME: ${TURN_USERNAME:-student}
+      TURN_PASSWORD: ${TURN_PASSWORD:?Run python3 scripts/init_env.py first}
+    depends_on: [coturn]
+    volumes:
+      - ./reports:/app/reports
+    networks: [lab]
+networks:
+  lab:
+    internal: true
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24

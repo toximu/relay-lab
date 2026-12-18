@@ -1,0 +1,114 @@
+{
+  "test": "no_permission_at_B",
+  "passed": true,
+  "events": [
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "edad85010205cc64e78354f4"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "e8792ea8bf971a0e843b3dc1"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "bde48f2d4b0d11f415c0f3dd"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        50163
+      ],
+      "relay": [
+        "172.30.0.2",
+        49165
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "b91928fa6522c68539cb5f75"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "f6a83e2fb9d8fda2ae882493"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "269e1f538f230f4e3a1c4878"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        34461
+      ],
+      "relay": [
+        "172.30.0.2",
+        49167
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "df4158f09e6564582ddc2285"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49167
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "346eb6302a81595fdc6e1dea"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "418c247db0d8c65c5b5a4ab8"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    }
+  ],
+  "cleanup_unconfirmed": 0
+}

@@ -1,0 +1,65 @@
+[
+    {
+        "Id": "sha256:cfcf075d1cc92edab42eaba26b4fd95cea7016be1e505a22d53155428c5787f5",
+        "RepoTags": [
+            "coturn/coturn:4.6.3"
+        ],
+        "RepoDigests": [
+            "coturn/coturn@sha256:71c3c990283385567f11794ee692e3a47b66fd9b0bb39e42afbe776e331dd888"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2025-02-17T15:38:29.419190001Z",
+        "Config": {
+            "User": "nobody:nogroup",
+            "ExposedPorts": {
+                "3478/tcp": {},
+                "3478/udp": {},
+                "5349/tcp": {},
+                "5349/udp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Entrypoint": [
+                "docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "--log-file=stdout",
+                "--external-ip=$(detect-external-ip)"
+            ],
+            "Volumes": {
+                "/var/lib/coturn": {}
+            },
+            "Labels": {
+                "org.opencontainers.image.revision": "1284a3f12471eed86bb698974b419d8af52c3bfd",
+                "org.opencontainers.image.source": "https://github.com/coturn/coturn",
+                "org.opencontainers.image.version": "4.6.3-r3"
+            },
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 145288194,
+        "GraphDriver": {
+            "Data": {
+                "LowerDir": "/var/lib/docker/overlay2/22dc2cb860fc8ab90329e74ad6eb852779b05c1e08f6f0f6f98986aae2dad027/diff:/var/lib/docker/overlay2/f686e4d04599eda74e5b98b4ffe9335cd0a4468de937adcfc58e99a5c5a76699/diff:/var/lib/docker/overlay2/ea88a5bed46f626f7fcb597bb6d95de2f1a1b772c5903092c5b02764f780deac/diff",
+                "MergedDir": "/var/lib/docker/overlay2/fe1108a97e4b7827737d31fabe9fd82bfb78de9bef6204bbb1b0e0882b350793/merged",
+                "UpperDir": "/var/lib/docker/overlay2/fe1108a97e4b7827737d31fabe9fd82bfb78de9bef6204bbb1b0e0882b350793/diff",
+                "WorkDir": "/var/lib/docker/overlay2/fe1108a97e4b7827737d31fabe9fd82bfb78de9bef6204bbb1b0e0882b350793/work"
+            },
+            "Name": "overlay2"
+        },
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:7914c8f600f532b7adbd0b003888e3aa921687d62dbe2f1f829d0ab6234a158a",
+                "sha256:a21e80729c2151312f3d3f9e974de4ef1f472f19950defc8acc376fd953c2e26",
+                "sha256:b6165845736602789b4b28ab712b19ecec51d0db8c5a52eb4301c988d935fac9",
+                "sha256:9828a7d4184b470e98854aafbd4d3f1304d5995adafba5d0dfe8ced46fe66729"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "0001-01-01T00:00:00Z"
+        }
+    }
+]

@@ -1,0 +1,221 @@
+{
+  "version": "1.0.0",
+  "runtime": "3.13.9",
+  "os": "Linux-6.17.10-100.fc41.x86_64-x86_64-with-glibc2.41",
+  "profile": "warmup",
+  "rate_limit": 5,
+  "payload_size": 256,
+  "cycles_started": 1,
+  "cycles_success": 1,
+  "cycles_failed": 0,
+  "cycles_cancelled": 0,
+  "allocated_total": 2,
+  "deleted_confirmed": 2,
+  "cleanup_unconfirmed": 0,
+  "allocation_unknown": 0,
+  "active_peak": 2,
+  "events": [
+    {
+      "client": "A",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "d718f531350f2c5044b127a1"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "7f8564c3ad1d9567674054ec"
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "6795e362bf1b391aec1cf9bb"
+    },
+    {
+      "client": "A",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        60424
+      ],
+      "relay": [
+        "172.30.0.2",
+        49165
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 1,
+      "status": "success",
+      "transaction_id": "ce4c084a51a605552b870d95"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": 401,
+      "transaction_id": "39a73211aae42c1249f61165"
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 3,
+      "status": "success",
+      "transaction_id": "7c92c94cb4f20ee54368a3d2"
+    },
+    {
+      "client": "B",
+      "action": "allocated",
+      "local": [
+        "172.30.0.3",
+        43731
+      ],
+      "relay": [
+        "172.30.0.2",
+        49177
+      ],
+      "lifetime": 60
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "388c3392cb890e01fd6006a9"
+    },
+    {
+      "client": "A",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49177
+      ]
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 8,
+      "status": "success",
+      "transaction_id": "55be9c99c2049ff26535a188"
+    },
+    {
+      "client": "B",
+      "action": "permission",
+      "peer": [
+        "172.30.0.2",
+        49165
+      ]
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "dd61b7d582bf81d3122e78c7"
+    },
+    {
+      "client": "A",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "ffba817b004e7651aeb2a6fd"
+    },
+    {
+      "client": "B",
+      "action": "refreshed",
+      "lifetime": 600
+    },
+    {
+      "client": "A",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "9815aa5153197dde93810928"
+    },
+    {
+      "client": "A",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "A",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    },
+    {
+      "client": "B",
+      "action": "response",
+      "method": 4,
+      "status": "success",
+      "transaction_id": "6b30fd1554df54013f17c893"
+    },
+    {
+      "client": "B",
+      "action": "deleted",
+      "lifetime": 0
+    },
+    {
+      "client": "B",
+      "action": "socket_closed",
+      "invalid": 0,
+      "late": 0
+    }
+  ],
+  "echo_records": [
+    {
+      "id": "524c5131f088e2d34d501ea00000000000000000",
+      "sha256": "32545ead0c1ac5ce72aba0ebaf498530fc04d0c14fb4e9e702a2983d251563e2",
+      "bytes": 256,
+      "outcome": "verified",
+      "latency_ms": 200.607530000525
+    }
+  ],
+  "latency_ms": [
+    200.607530000525
+  ],
+  "payload_bytes_sent": 256,
+  "payload_bytes_verified": 256,
+  "stop_reason": null,
+  "echo_sent": 1,
+  "echo_verified": 1,
+  "echo_timeout": 0,
+  "echo_mismatch": 0,
+  "echo_duplicate": 0,
+  "echo_foreign": 0,
+  "echo_cancelled": 0,
+  "server": [
+    "172.30.0.2",
+    3478
+  ],
+  "observation_s": 2.611928098000135,
+  "send_window_s": 2.6024320790002093,
+  "sent_datagrams": 14,
+  "actual_rate": 5.379583241756864,
+  "udp_destinations": [
+    [
+      "172.30.0.2",
+      3478
+    ]
+  ],
+  "verified_goodput_Bps": 98.01188638998545,
+  "echo_success_rate": 1.0,
+  "latency_n": 1,
+  "p50_ms": 200.607530000525,
+  "p95_ms": 200.607530000525,
+  "active_client_remainder": 0,
+  "server_remainder_verified": false,
+  "ok": true
+}

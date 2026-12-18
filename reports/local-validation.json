@@ -1,0 +1,82 @@
+{
+  "runtime": "3.13.9",
+  "os": "Linux-6.17.10-100.fc41.x86_64-x86_64-with-glibc2.40",
+  "checks": [
+    {
+      "name": "unit",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "unpacked_help",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "unpacked_dry_run",
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "unpacked_reject_invalid_rate",
+      "exit_code": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "docker_access",
+      "exit_code": 1,
+      "expected": 0,
+      "passed": false
+    }
+  ],
+  "checked_at_utc": "2026-12-18T09:26:51.732728+00:00",
+  "archive_sha256": "b7d6cc3c5c603820817e23005c36a5fef4ab5d1ed980c7a08de2ba7451208f0a",
+  "archive_has_no_env_or_pyc": true,
+  "docker_available": false,
+  "integration_status": "saved Docker reports verified; docker_available refers to current process only",
+  "profiles": {
+    "smoke": {
+      "status": "passed",
+      "found": [
+        "smoke.json"
+      ],
+      "missing": []
+    },
+    "churn": {
+      "status": "passed",
+      "found": [
+        "churn.json"
+      ],
+      "missing": []
+    },
+    "P1x3": {
+      "status": "passed",
+      "found": [
+        "stable-1.json",
+        "stable-2.json",
+        "stable-3.json"
+      ],
+      "missing": []
+    },
+    "P2x3": {
+      "status": "passed",
+      "found": [
+        "churn-1.json",
+        "churn-2.json",
+        "churn-3.json"
+      ],
+      "missing": []
+    },
+    "P3": {
+      "status": "passed",
+      "found": [
+        "stop.json"
+      ],
+      "missing": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "network": "relaylab_lab",
+  "stale_endpoint": "relaylab-cli-run-188172aa7a22",
+  "incident_status": "resolved_by_user",
+  "evidence_source": "user terminal output and confirmation in conversation",
+  "container_lookup": "No such container",
+  "disconnect_command": "docker network disconnect -f relaylab_lab relaylab-cli-run-188172aa7a22",
+  "network_remove_command": "docker network rm relaylab_lab",
+  "scope": "cleanup of the previous run; independent Docker check after the latest rerun was not performed"
+}
